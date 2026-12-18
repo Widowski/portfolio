@@ -1,20 +1,18 @@
+
 import "../styles/Navbar.css"
 
 const Navbar = () => {
   return (
-    
     <nav className="navbar">
-
-      <div>Navbar</div>
+      <a className="nav-logo" href="#hero">NP.</a>
 
       <ul className="nav-links">
-        <li><a href="/hero">Hero</a></li>
-        <li><a href="/about">About</a></li>
-        <li><a href="/projects">Projects</a></li>
-        <li><a href="/footer">Footer</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    
   )
 }
 
