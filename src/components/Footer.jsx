@@ -27,10 +27,6 @@ const Footer = () => {
           >
             GitHub ↗
           </a>
-
-          <a href="mailto:njpetersen05@gmail.com">
-            Email ↗
-          </a>
         </div>
 
         <div className="footer-bottom">

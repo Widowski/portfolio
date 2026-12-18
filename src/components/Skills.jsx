@@ -29,7 +29,7 @@ const Skills = () => {
   return (
     <section id="skills" className="skills-section">
       <p className="section-label">02 / TECHNICAL SKILLS</p>
-      <h2 className="section-title">Tools of the trade.</h2>
+      <h2 className="section-title">Things I know.</h2>
 
       <p className="muted skills-intro">
         Technologies and tools I've worked with through

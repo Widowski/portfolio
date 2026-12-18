@@ -3,7 +3,7 @@ const About = () => {
   return (
     <section id="about" className="about-section">
       <p className="section-label">01 / ABOUT ME</p>
-      <h2 className="section-title">A little about me.</h2>
+      <h2 className="section-title">Things About Me.</h2>
 
       <div className="about-content">
         <div className="about-text">
