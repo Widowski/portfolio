@@ -8,19 +8,13 @@ const Hero = () => {
         </p>
 
         <h1>
-          Nathaniel Petersen<span>.</span>
+          Nathaniel Petersen
         </h1>
-
-        <h2>
-          Building at the intersection of
-          <span> hardware and software.</span>
-        </h2>
 
         <p className="hero-description">
           I'm a Computer Engineering student interested in
           embedded systems, digital design, and low-level
-          programming. I enjoy turning complex engineering
-          concepts into practical, working systems.
+          programming. I enjoy building things.
         </p>
 
         <div className="hero-buttons">

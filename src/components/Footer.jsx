@@ -34,7 +34,6 @@ const Footer = () => {
         </div>
 
         <div className="footer-bottom">
-          <span>© 2026 Nathaniel Petersen</span>
           <span>Built with React & Vite</span>
         </div>
       </div>

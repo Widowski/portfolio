@@ -46,22 +46,6 @@ const projects = [
       "Documented robot prototyping, sensor calibration, PID controller tuning, and performance across multiple competition tracks.",
     link: "https://widowski.github.io/ECE5-Website/",
     linkText: "View Project Website ↗"
-  },
-  {
-    number: "04",
-    title: "Arduino Binary Calculator",
-    category: "EMBEDDED SYSTEMS · STEM OUTREACH",
-    technologies: [
-      "Arduino",
-      "C++",
-      "OLED / I²C",
-      "Digital Logic",
-      "Embedded Systems"
-    ],
-    description:
-      "Developed an Arduino-based binary calculator with physical button inputs, an OLED display, and support for basic arithmetic operations.",
-    details:
-      "Created a hands-on workshop and adapted the project into smaller kits for middle school students, introducing circuit construction, Arduino programming, and binary arithmetic."
   }
 ]
 
