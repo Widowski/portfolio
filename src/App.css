@@ -365,6 +365,19 @@ section {
   font-size: 0.8rem;
 }
 
+.project-link {
+display: inline-block;
+margin-top: 20px;
+color: #68a5ff;
+font-weight: 600;
+font-size: 0.9rem;
+transition: color 0.2s ease;
+}
+
+.project-link:hover {
+  color: #a1c7ff;
+}
+
 /* RESPONSIVE LAYOUT */
 
 @media (max-width: 800px) {
@@ -389,19 +402,6 @@ section {
 
   .project-card {
     min-height: auto;
-  }
-
-  .project-link {
-  display: inline-block;
-  margin-top: 20px;
-  color: #68a5ff;
-  font-weight: 600;
-  font-size: 0.9rem;
-  transition: color 0.2s ease;
-  }
-
-  .project-link:hover {
-    color: #a1c7ff;
   }
 
   .footer-bottom {

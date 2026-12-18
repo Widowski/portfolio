@@ -3,7 +3,7 @@ const Footer = () => {
   return (
     <footer id="contact" className="footer">
       <div className="footer-content">
-        <p className="section-label">04 / GET IN TOUCH</p>
+        <p className="section-label">05 / GET IN TOUCH</p>
 
         <h2>Let's connect.</h2>
 
